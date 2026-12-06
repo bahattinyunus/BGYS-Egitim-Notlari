@@ -81,3 +81,7 @@ Bu proje, akademik bir referans kaynağı olarak sürekli güncellenmektedir. Ka
 ---
 **Lisans:** [MIT](./LICENSE)  
 **Müellif:** Bahattin Yunus Çetin
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
